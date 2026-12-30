@@ -98,6 +98,7 @@ linkcheck_ignore = [
   r'https://quickbooks\.intuit\.com',
   r'https://ramp\.com',
   r'https://ramp\.robojackets\.org',
+  r'https://secure\.paymode\.com',
   r'https://sos\.ga\.gov',
   r'https://support\.mercury\.com',
   r'https://support\.ramp\.com',
